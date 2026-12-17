@@ -1,0 +1,5 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="app_name">Phone Agent</string>
+    <string name="a11y_desc">讓 Phone Agent 讀取畫面內容並代替你點擊、輸入，以完成你用語音交代的工作。</string>
+</resources>
